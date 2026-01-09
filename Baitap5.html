@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Món nổi bật</title>
+
+    <style>
+        body {
+            background: #f2f2f2;
+            font-family: Arial;
+        }
+
+        .container {
+            width: 1000px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+       
+        .row {
+            display: flex;
+            margin-bottom: 20px;
+        }
+
+        
+        .card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+            margin-right: 15px;
+        }
+
+        .card:last-child {
+            margin-right: 0;
+        }
+
+        .big {
+            width: 60%;
+        }
+
+       
+        .small {
+            width: 20%;
+        }
+
+        
+        .normal {
+            width: 33.33%;
+        }
+
+        
+        .card img {
+            width: 100%;
+            border-radius: 10px 10px 0 0;
+        }
+
+        
+        .content {
+            padding: 10px;
+            text-align: center;
+        }
+
+        .price {
+            color: orange;
+            font-size: 14px;
+        }
+
+        
+        .card:hover {
+            transform: translateY(-5px);
+            transition: 0.3s;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h2>Món Nổi Bật Hôm Nay</h2>
+
+        
+        <div class="row">
+            <div class="card big">
+                <img src="https://images.unsplash.com/photo-1544025162-d76694265947">
+                <div class="content">
+                    <h4>Grilled Wagyu Beef</h4>
+                    <div class="price">1.200.000 đ</div>
+                </div>
+            </div>
+
+            <div class="card small">
+                <img src="https://images.unsplash.com/photo-1559847844-5315695dadae">
+                <div class="content">
+                    <h4>Seared Scallops</h4>
+                    <div class="price">320.000 đ</div>
+                </div>
+            </div>
+
+            <div class="card small">
+                <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141">
+                <div class="content">
+                    <h4>Truffle Eggs</h4>
+                    <div class="price">180.000 đ</div>
+                </div>
+            </div>
+        </div>
+
+        
+        <div class="row">
+            <div class="card normal">
+                <img src="https://images.unsplash.com/photo-1553621042-f6e147245754">
+                <div class="content">
+                    <h4>Lobster Bisque</h4>
+                    <div class="price">420.000 đ</div>
+                </div>
+            </div>
+
+            <div class="card normal">
+                <img src="./assets/images/Screenshot 2026-01-09 220625.png">
+                <div class="content">
+                    <h4>Foie Gras</h4>
+                    <div class="price">580.000 đ</div>
+                </div>
+            </div>
+
+            <div class="card normal">
+                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836">
+                <div class="content">
+                    <h4>Chef Special</h4>
+                    <div class="price">350.000 đ</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
