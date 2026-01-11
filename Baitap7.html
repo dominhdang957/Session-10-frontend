@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: "Inter", sans-serif;
+        }
+        .header {
+            background-image:url(a90e60c0f63b6eb12e37b1db209a7028f01ae037.png);
+            height: 600px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .header_content {
+           color: white;
+           margin: 20px;
+           
+        }
+        .body {
+            width: 1400px;        
+            height: 750px;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            flex-wrap: wrap;
+            margin: 0 200px;
+        }
+        .body div{
+            margin: 40px 0;
+            width: 300px;
+            height: 300px;
+
+        }
+        .room_main {
+            background-image: url(./images/Luxury\ Dining\ Room.png);
+            border-radius: 15px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: end;
+        }
+        .room_table {
+            background-image: url(./images/Elegant\ Table.png);
+            border-radius: 15px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: end;
+        }
+        .room_dish {
+            background-image: url(./images/Fine\ Dining\ Dish.png);
+            border-radius: 15px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: end;
+        }
+        .room_dish_main {
+            background-image: url(./images/Gourmet\ Plating.png);
+            border-radius: 15px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: end;
+        }
+        .room_love {
+            background-image: url(./images/Open\ Kitchen.png);
+            border-radius: 15px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: end;
+        }
+        .room_modern {
+            background-image: url(./images/Romantic\ Dinner.png);
+            border-radius: 15px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: end;
+        }
+        .room_desert {
+            background-image: url(./images/Gourmet\ Dessert.png);
+            border-radius: 15px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: end;
+        }
+        
+        .content {
+            color: white;
+            font-size: 20px;
+            margin-bottom: 30px;
+        }
+        .register {
+            background-color: #8B0000;
+            min-height: 480px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        h2 {
+            color: white;
+            font-size: 47.5px;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+        .formm p {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+        .top {
+            display: flex;
+            gap: 12px;
+        }
+        input {
+            width: 220px;
+            padding: 14px 16px;
+            border-radius: 8px;
+            border: none;
+            outline: none;
+            font-size: 14px;
+        }
+        button {
+            padding: 20px 40px;
+            border-radius: 15px;
+            color: #8B0000;
+            font-size: 20px;
+            font-weight: 700;
+            transition: all 0,05s ease-in;
+
+        }
+        button:hover {
+            background-color: rgb(62, 130, 189);
+            color: black;
+            transform: translateY(-5px);
+            box-shadow: 0 0 0 0,2 rgba(0,0,0,0,2);
+        }
+        footer {
+            background-color: black;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 20px;
+            min-height: 98px;
+        }
+        @media (max-width:768px) {
+            .body {
+                width: 45%;
+            }
+            h1 {
+                font-size: 28px;
+            }
+
+
+        }
+        @media (max-width: 390px) {
+        .room {
+            width: 100%;
+        }
+
+        .top {
+            flex-direction: column;
+        }
+
+        input {
+            width: 100%;
+        }
+
+        h1 {
+            font-size: 22px;
+        }
+    }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <h1 class="header_content">Đặt Bàn Tại La Belle Époque</h1>
+        <p class="header_content">Trải nghiệm không gian Fine Dining sang trọng và dịch vụ hoàn hảo</p>
+    </header>
+    <div class="body">
+        <div class="room_main">
+            <h3 class="content">Không Gian Chính</h3>
+            <p class="content">Sang trọng với ánh sáng ấm áp</p>
+        </div>
+        <div class="room_table">
+            <h3 class="content">Bàn Tiệc Tinh Tế</h3>
+            <p class="content">Bộ đồ ăn cao cấp và bố trí hoàn hảo</p>
+
+        </div>
+        <div class="room_dish">
+            <h3 class="content">Món Ăn Nghệ Thuật</h3>
+            <p class="content">Plasting đỉnh cao từ đầu bếp</p>
+        </div>
+        <div class="room_dish_main">
+            <h3 class="content">Món Chính cao cấp</h3>
+            <p class="content">Nguyên liệu tươi và sáng tạo</p>
+            
+        </div>
+        <div class="room_love">
+            <h3 class="content">Bàn Ăn Lãng Mạng</h3>
+            <p class="content">Nến, hoa và không khí riêng tư</p>
+        </div>
+        <div class="room_modern">
+            <h3 class="content">Bếp mở hiện đại</h3>
+            <p class="content">Xem đầu bếp chế biến trực tiếp</p>
+        </div>
+        <div class="room_desert">
+            <h3 class="content">Món Tráng Miệng Ngon và Tinh Tế</h3>
+            <p class="content">Edbile và Plating nghệ thuật</p>
+        </div>
+
+    </div>
+    <section class="register">
+        <h2>Đặt Bàn Ngay Hôm Nay</h2>
+       <div class="formm">
+        <p>Chúng tôi sẽ liên hệ cho bạn nếu bạn có thắc mắc</p>
+         <form action="submit" method="GET">
+            <div class="top">
+                <div>
+                <input type="text" name="username" placeholder="Họ và tên">
+                </div>
+                <div>
+                    <input type="tel" name="telephone" placeholder="Số điện thoại">
+                </div>
+                <div>
+                    <input type="email" name="email" placeholder="dominhdan334g@gmail.com">
+                </div>
+            </div>
+           <div class="top">
+                 <div>
+                    <input type="date" name="birtday">
+                </div>
+                <div>
+                    <input type="time" name="time" >
+                </div>
+                <div>
+                    <input type="number" name="số lượng khách " placeholder="Số lượng khách'">
+                </div>
+           </div>
+            <div class="btn">
+                <button>Gửi Yêu Cầu Đặt Bàn</button>
+            </div>
+        </form> 
+       </div>
+
+    </section>
+    <footer> 
+        <p>&copy; 2025 La Belle Époque - Fine Dining Restaurant. All rights reserved.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gourmet</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+header {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    padding: 20px 60px;
+    display: flex;
+    color: white;
+    background: #1E1E1E;
+    position: fixed;
+    z-index: 10;
+}
+.header {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+header h2 {
+    color: #d4af37;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+
+.hero {
+    height: 100vh;
+    background: url("./bda3e7d064464cd7f2c9fc4b4ee5de38890ed225.jpg");
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero-content p {
+    font-size: 14px;
+    max-width: 500px;
+    line-height: 1.6;
+}
+
+.hero-content button {
+    margin-top: 20px;
+    padding: 12px 30px;
+    border-radius: 30px;
+    border: none;
+    background: #d4af37;
+    font-weight: bold;
+}
+
+
+.dishes {
+    padding: 80px 60px;
+    text-align: center;
+}
+
+.dishes h2 {
+    margin-bottom: 40px;
+}
+
+.dish-list {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.dish {
+    width: 250px;
+    height: 200px;
+    border-radius: 16px;
+}
+
+
+.about {
+    background: #1a1a1a;
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.about h2 {
+    color: #d4af37;
+    margin-bottom: 20px;
+}
+
+.about p {
+    max-width: 600px;
+    margin: auto;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+
+footer {
+    background: #111;
+    color: gray;
+    text-align: center;
+    padding: 15px;
+    font-size: 12px;
+}
+
+
+@media (max-width: 768px) {
+    header {
+        padding: 20px 30px;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .dish {
+        width: 45%;
+    }
+}
+
+
+@media (max-width: 390px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav a {
+        margin: 0 10px;
+    }
+
+    .hero {
+        height: auto;
+        padding: 120px 20px;
+    }
+
+    .hero-content h1 {
+        font-size: 24px;
+    }
+
+    .dish {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+   <div  class="header">
+     <h2>Gourmet</h2>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Menu</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+   </div>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Trải Nghiệm Ẩm Thực Đỉnh Cao</h1>
+        <p>
+            Những món ăn tinh tế được chế biến từ nguyên liệu tươi ngon nhất,
+            mang đến hương vị khó quên cho thực khách.
+        </p>
+        <button>Khám Phá Menu</button>
+    </div>
+</section>
+
+<section class="dishes">
+    <h2>Món Ăn Nổi Bật</h2>
+    <div class="dish-list">
+        <div class="dish" style="background-image:url('./Overlay+Shadow.png')"></div>
+        <div class="dish" style="background-image:url('./Paragraph+Background.png')"></div>
+        <div class="dish" style="background-image:url('./Overlay+Shadow\ \(1\).png')"></div>
+        <div class="dish" style="background-image:url('./Overlay+Shadow\ \(2\).png')"></div>
+    </div>
+</section>
+
+<section class="about">
+    <h2>Về Chúng Tôi</h2>
+    <p>
+        Nhà hàng Gourmet là nơi hội tụ của nghệ thuật ẩm thực và sự tinh tế.
+        Với đội ngũ đầu bếp giàu kinh nghiệm, chúng tôi mang đến những món ăn
+        không chỉ ngon miệng mà còn là một trải nghiệm thị giác và cảm xúc đáng nhớ.
+    </p>
+</section>
+
+<footer>
+    © 2025 Nhà Hàng Gourmet. Tất cả quyền được bảo lưu.
+</footer>
+
+</body>
+</html>

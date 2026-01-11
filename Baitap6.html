@@ -34,18 +34,61 @@
             justify-content: center;
             padding: 20px;
         }
+
         .hero {
             display: flex;
+            flex-direction: column;
             align-items: center;
+            background-color: bisque;
+            padding: 50px;
+            margin: 40px 350px;
+            border-radius: 20px;
+            gap: 20px;
+            box-shadow: 1px 2px 1px rgba(0, 0,0, 0.2);
+        } 
+
+        img {
+            width: 500px;
+            border-radius: 20px;
            
         }
-        img {
-            width: 400px;
+        .hero p:nth-child(2) {
+            font-size: 30px;
+            font-weight: 700;
         }
+        .hero p:nth-child(3) {
+            color: rgba(0, 0, 0, 0.348);
+        }
+        span {
+            color: rgb(122, 120, 15);
+            font-size: 20px;
+        }
+        .section_container {
+            background-color: bisque;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+            margin: 12px 350px;
+            border-radius: 20px;
+        }
+        .hed {
+            font-weight: 700;
+            margin-bottom: 20px;
+            font-size: 20px;
+        }
+        
+        
         
         footer {
             height: 80px;
             background-color: black;
+            color: white;
+            display: flex;
+            justify-content: center;
+        }
+        footer p {
+            margin-top: 30px;
         }
     </style>
 </head>
@@ -67,22 +110,22 @@
             <img src="./assets/images/Screenshot 2026-01-09 220614.png" alt="">
             <p>Nghệ thuật Plating Trong Fine Dining</p>
             <p>khám phá cách các đầu bếp hàng đầu biến món ăn thành tác phẩm nghệ thuật, từ kỹ thuật cơ bản dến sáng tạo đỉnh cao.</p>
-            <span>Đọc thêm</span>
+            <span>Đọc thêm &rarr;</span>
         </section>
         <section>
             <h2>Các bài viết khác</h2>
         </section>
-        <section>
+        <section  class="section_container">
             <div>
-                <p>Bí Quyết Chọn Nguyên liệu Cao Cấp</p>
+                <p class="hed">Bí Quyết Chọn Nguyên liệu Cao Cấp</p>
                 <p>Từ Wagyu Nhật Bản đến hải sản tươi sống,học cách chọn nguyên liệu  để tạo nên món ăn hoàn hảo.</p>
             </div>
             <div>
-                <p>Xu Hướng Ẩm thực 2025</p>
+                <p class="hed">Xu Hướng Ẩm thực 2025</p>
                 <p>Những phong cách và nguyên liệu đang lên ngôi trong thế giới Fine Dining.</p>
             </div>
             <div>
-                <p>Hành Trình Của Một Đầu Bếp Michellin</p>
+                <p class="hed">Hành Trình Của Một Đầu Bếp Michellin</p>
                 <p>Chia sẻ từ đầu bếp từng đạt sao Mechelin về đam mê và thử thách trong bếp</p>
             </div>
         </section>
